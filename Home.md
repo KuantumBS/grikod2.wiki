@@ -1,4 +1,5 @@
 # grikod2 (Gri Kod, Gray Code)
+---
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15352206.svg)](https://doi.org/10.5281/zenodo.15352206)
 
@@ -17,6 +18,7 @@
 [![Binder](https://terrarium.evidencepub.io/badge_logo.svg)](https://terrarium.evidencepub.io/v2/gh/KuantumBS/grikod2/HEAD)
 [![PyPI version](https://badge.fury.io/py/grikod2.svg)](https://badge.fury.io/py/grikod2)
 [![PyPI Downloads](https://static.pepy.tech/badge/grikod2)](https://pepy.tech/projects/grikod2)
+[![Linted with Ruff](https://img.shields.io/badge/Linted%20with-Ruff-green?logo=python&logoColor=white)](https://github.com/astral-sh/ruff)
 
 ---
 
@@ -206,4 +208,62 @@ Keçeci, Mehmet. "Grikod2". Zenodo, 06 Mayıs 2025. https://doi.org/10.5281/zeno
 
 ```
 This project is licensed under the MIT License.
+
 ```
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FWhiteSymmetry%2Fgrikod2.svg?type=shield&issueType=license)](https://app.fossa.com/projects/git%2Bgithub.com%2FWhiteSymmetry%2Fgrikod2?ref=badge_shield&issueType=license)
+
+# Pixi:
+
+[![Pixi](https://img.shields.io/badge/Pixi-Pixi-brightgreen.svg)](https://prefix.dev/channels/bilgi)
+
+pixi init grikod2
+
+cd grikod2
+
+pixi workspace channel add https://repo.prefix.dev/bilgi --prepend
+
+✔ Added https://repo.prefix.dev/bilgi
+
+pixi add grikod2
+
+✔ Added grikod2 >=1.1.4,<2
+
+pixi install
+
+pixi shell
+
+pixi run python -c "import grikod2; print(grikod2.__version__)"
+
+### Çıktı: 1.1.4
+
+pixi remove grikod2
+
+conda install -c https://prefix.dev/bilgi grikod2
+
+pixi run python -c "import grikod2; print(grikod2.__version__)"
+
+### Çıktı: 1.1.4
+
+pixi run pip list | grep grikod2
+
+### grikod  1.1.4
+
+pixi run pip show grikod2
+
+Name: grikod2
+
+Version: 1.1.4
+
+Summary: Converts binary numbers to Gray Code. Grikod2 (Gray Code, Grey Code)
+
+Home-page: https://github.com/KuantumBS/grikod2
+
+Author: Mehmet Keçeci
+
+Author-email: Mehmet Keçeci <...>
+
+License: MIT License
+
+Copyright (c) 2025 Mehmet Keçeci
+
